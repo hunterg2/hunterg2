@@ -1,6 +1,6 @@
 ```
 hunnaG_
-// games · discord bots · tools
+// games · discord bots · apps and tools
 
 games, released
 [ ACTIVE ] Blob Siege            a blocky shooter with friends or bots: build forts, outlast the horde
@@ -21,10 +21,8 @@ discord bots
 [ SLOWLY ] DBDBot                any Dead by Daylight map in two clicks
 [ SLOWLY ] MafiaBot              the Mafia party game in a text channel, with the bot as narrator
 
-tools
-[ DONE   ] Ariadne               a private photo organizer that runs on your own computer
-[ DONE   ] Plutus                a simple ledger for clients and payments, in one file you keep
-[ DONE   ] BDFR GUI              a simple window for bulk-downloading Reddit users' posts
+apps and tools, in development
+[ ACTIVE ] Persephone            a Windows app that keeps your wallpaper changing, from your own pictures
 
 active · slowly · polish: how often it still gets updates
 
@@ -32,7 +30,7 @@ hunnag.pages.dev · hunnag.pages.dev/status · hunnag.itch.io · discord.gg/AxNc
 ```
 
 I'm hunnaG. I make games of several kinds, Discord bots you can add to a server in two clicks,
-and small tools that turned out worth sharing. Everything is on my hub: what each thing does,
+and small apps for your own computer. Everything is on my hub: what each thing does,
 what each bot needs and why, a log of what I changed, and a live status page.
 For questions, bug reports, ideas, or just to say hi, join the [hunnaG Discord](https://discord.gg/AxNc8RNJtd).
 
@@ -40,7 +38,7 @@ For questions, bug reports, ideas, or just to say hi, join the [hunnaG Discord](
 |---|---|---|
 | **Games** | [Blob Siege](https://hunnag.pages.dev/games/blob-siege/) · [Smugglers N Sheriffs](https://hunnag.pages.dev/games/smugglers-n-sheriffs/) · [Monopalade](https://hunnag.pages.dev/games/monopalade/) · [Unlucky Traveler](https://hunnag.pages.dev/games/unlucky-traveler/) · [Elements](https://hunnag.pages.dev/games/elements/) · [Plunderbound](https://hunnag.pages.dev/games/plunderbound/) | all play in the browser, three on [itch.io](https://hunnag.itch.io) too. Elements is not my design: it's a faithful fan recreation of Zanzarino Design's Flash card game. Plunderbound gets a download soon |
 | **Discord bots** | [TicketBot](https://hunnag.pages.dev/bots/ticketbot/) · [RoleReactionBot](https://hunnag.pages.dev/bots/rolereactionbot/) · [EventBot](https://hunnag.pages.dev/bots/eventbot/) · [GiveawayBot](https://hunnag.pages.dev/bots/giveawaybot/) · [ScribeBot](https://hunnag.pages.dev/bots/scribebot/) · [DBDBot](https://hunnag.pages.dev/bots/dbdbot/) · [MafiaBot](https://hunnag.pages.dev/bots/mafiabot/) | I explain every permission, skip privileged intents wherever a feature allows it, and give each one the same `/<bot> admins`, `/<bot> help` and `/<bot> info` · [status](https://hunnag.pages.dev/status/) |
-| **Tools** | [Ariadne](https://github.com/hunterg2/ariadne) · [Plutus](https://github.com/hunterg2/plutus) · [BDFR GUI](https://github.com/hunterg2/bdfr-gui) · [FlowDownloader](https://github.com/hunterg2/FlowDownloader) | the source is here, under the GPL |
+| **Apps and tools** | [Persephone](https://hunnag.pages.dev/apps/persephone/) | a wallpaper changer for Windows, still being tested. The download comes when it's ready |
 | **Hackathons** | [Crypto Profile Aggregator](https://github.com/hunterg2/crypto-profile-aggregator) (2019, first-place sponsor award) · [Tote-ily](https://github.com/hunterg2/tote-ily) (2022) | weekend builds I've kept as they were |
 
 Lately, from the hub's log:
