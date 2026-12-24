@@ -44,11 +44,11 @@ For questions, bug reports, ideas, or just to say hi, join the [hunnaG Discord](
 Lately, from the hub's log:
 
 <!-- lately:start -->
+- Dec 23 · [Blob Siege](https://hunnag.pages.dev/games/blob-siege/): Fort Wars, a new mode: build up your fort, then break into theirs and steal the flag.
 - Dec 20 · [Blob Siege](https://hunnag.pages.dev/games/blob-siege/): The Looter, a zombie that runs off with a sack of money, plus leaning, a new hotbar, the Ripsaw Launcher, a comms wheel and new cover on sixteen maps.
 - Dec 13 · [Blob Siege](https://hunnag.pages.dev/games/blob-siege/): Zombie dogs that hunt in packs, special waves, new fights for the Zombie Eye and the Zombie Lich, and steel, slit and garage doors to build.
 - Dec 6 · [Blob Siege](https://hunnag.pages.dev/games/blob-siege/): The Sandbox with friends, building in whole shapes, a Blobpedia with a page for everything in the game, and smoother movement online.
 - Dec 4 · [Blob Siege](https://hunnag.pages.dev/games/blob-siege/): The Zombie Lich can be beaten now: he heals far less and his skulls break. Boss rush is easier too, with a hood and burning shoes to earn.
-- Dec 3 · [Blob Siege](https://hunnag.pages.dev/games/blob-siege/): A boss rush mode, a map high above the clouds, bots with personalities of their own, and a lobby you can walk around in while you wait.
 <!-- lately:end -->
 
 Everything I changed: [the log](https://hunnag.pages.dev/log/) ([RSS](https://hunnag.pages.dev/log.xml)).
